@@ -8,11 +8,11 @@ The Midi Fighter Twister (MFT) has 16 encoders, 16 buttons (referred to as "butt
 ## Pages
 A "page" is the current state of the 16 buttons and encoders on the front of the MFT.  The current script has the following pages
 * Track Overview
-> Controls macros and track functions
+** Controls macros and track functions
 * Mixer Mode: Main & Mixer Mode: Eight
-> Mixer functions
+** Mixer functions
 * User
-> User assignable buttons and encoders.
+** User assignable buttons and encoders.
 
 ## Overview Page
 The script defaults to the Overview Page.  Controls for this page are
